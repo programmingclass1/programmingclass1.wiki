@@ -1,10 +1,10 @@
 ## Syllabus
 
  1. Brief history of computing
-  1.1 Hardware
-  1.2 Operating systems
-  1.3 Applications
-  1.4 Programming languages
+  - Hardware
+  - Operating systems
+  - Applications
+  - Programming languages
 
 Developer Mindset
 Problem Solving
