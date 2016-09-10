@@ -1,5 +1,5 @@
-Welcome to the programmingclass1 wiki!
+# Welcome to the programmingclass1 wiki!
 
-Table of Contents
+## Table of Contents
 
- 1. Syllabus
+ 1. [[Syllabus|Syllabus]]
